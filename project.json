@@ -1,0 +1,21 @@
+{
+  "overview": "An appointment booking site for a handwriting course featuring a hero home page, services showcase (Cursive Writing, Special Needs/Dysgraphia Support, Executive Function/Note-taking Skills), About Us section, and a booking form with handwriting image upload and instant confirmation.",
+  "features": [
+    "Hero home page with mission statement",
+    "Services page with 3 course offerings",
+    "About Us page with instructor story",
+    "Appointment booking form with image upload",
+    "Instant booking confirmation page",
+    "Purple branding, responsive design",
+    "Contact details in footer"
+  ],
+  "category": "appointment-booking",
+  "tags": [
+    "handwriting",
+    "appointment",
+    "booking",
+    "education",
+    "purple"
+  ],
+  "last_updated": "2026-04-15T12:00:00.804Z"
+}

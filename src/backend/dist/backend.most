@@ -1,0 +1,24 @@
+// Version: 1.0.0
+type BookingId__856865434 = Nat;
+type Booking__998545934 =
+  {
+    className : Text;
+    createdAt : Timestamp__177202075;
+    handwritingImage : ExternalBlob__246066408;
+    id : BookingId__856865434;
+    schoolName : Text;
+    studentName : Text
+  };
+type ExternalBlob__246066408 = Blob;
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type Timestamp__177202075 = Int;
+actor {
+  stable bookings :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Booking__998545934]];
+      var elementIndex : Nat__490723111
+    };
+  stable nextBookingId : [var Nat]
+};
